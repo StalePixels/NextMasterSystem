@@ -40,6 +40,7 @@
 - Added compatibility with Shadow of the Beast.
 - Added compatibility with SpellCaster.
 - Added compatibility with Super Tetris.
+- Added compatibility with Taito Chase H.Q..
 - Added compatibility with The Cyber Shinobi.
 - Added compatibility with Deep Duck Trouble Starring Donald Duck.
 - Added compatibility with Desert Strike.
