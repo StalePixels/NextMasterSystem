@@ -38,6 +38,7 @@
 - Added compatibility with Joe Montana Football.
 - Added compatibility with Michael Jackson's Moonwalker.
 - Added compatibility with Shadow of the Beast.
+- Added compatibility with SpellCaster.
 - Added compatibility with Super Tetris.
 - Added compatibility with The Cyber Shinobi.
 - Added compatibility with Deep Duck Trouble Starring Donald Duck.
