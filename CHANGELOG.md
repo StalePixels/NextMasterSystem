@@ -37,6 +37,7 @@
 - Added compatibility with Cyborg Hunter.
 - Added compatibility with Danan - The Jungle Fighter.
 - Added compatibility with Dragon Crystal.
+- Added compatibility with Dynamite Duke.
 - Added compatibility with F1.
 - Added compatibility with G-LOC - Air Battle.
 - Added compatibility with Galaxy Force.
