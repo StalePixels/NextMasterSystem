@@ -57,6 +57,7 @@
 - Added compatibility with Line of Fire.
 - Added compatibility with Michael Jackson's Moonwalker.
 - Added compatibility with Quartet.
+- Added compatibility with RoboCop Versus The Terminator.
 - Added compatibility with Rocky.
 - Added compatibility with Running Battle.
 - Added compatibility with Shadow of the Beast.
