@@ -54,6 +54,7 @@
 - Added compatibility with SpellCaster.
 - Added compatibility with Super Racing.
 - Added compatibility with Super Tetris.
+- Added compatibility with Superman - The Man of Steel.
 - Added compatibility with Taito Chase H.Q..
 - Added compatibility with Tecmo World Cup '93.
 - Added compatibility with The Cyber Shinobi.
