@@ -52,6 +52,7 @@
 - Added compatibility with Rocky.
 - Added compatibility with Shadow of the Beast.
 - Added compatibility with SpellCaster.
+- Added compatibility with Super Racing.
 - Added compatibility with Super Tetris.
 - Added compatibility with Taito Chase H.Q..
 - Added compatibility with Tecmo World Cup '93.
