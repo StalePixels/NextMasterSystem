@@ -45,6 +45,7 @@
 - Added compatibility with Heroes of the Lance.
 - Added compatibility with Joe Montana Football.
 - Added compatibility with Michael Jackson's Moonwalker.
+- Added compatibility with Quartet.
 - Added compatibility with Rocky.
 - Added compatibility with Shadow of the Beast.
 - Added compatibility with SpellCaster.
