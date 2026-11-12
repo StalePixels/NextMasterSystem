@@ -92,6 +92,7 @@
 - Added compatibility with Legend of Illusion Starring Mickey Mouse.
 - Added compatibility with Lemmings.
 - Added compatibility with The Incredible Crash Dummies.
+- Added compatibility with The Jungle Book.
 - Added compatibility with The Lion King.
 - Added compatibility with Lord of the Sword.
 - Added compatibility with The Lucky Dime Caper Starring Donald Duck.
