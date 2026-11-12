@@ -5,6 +5,7 @@
 - Added compatibility with Ace of Aces.
 - Added compatibility with Action Fighter.
 - Added compatibility with After Burner.
+- Added compatibility with Aladdin.
 - Added compatibility with Aleste.
 - Added compatibility with Alex Kidd - High-Tech World.
 - Added compatibility with Alex Kidd - The Lost Stars.
