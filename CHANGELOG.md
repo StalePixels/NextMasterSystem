@@ -139,6 +139,7 @@
 - Added compatibility with Super Space Invaders.
 - Added compatibility with Taz in Escape from Mars.
 - Added compatibility with Taz-Mania.
+- Added compatibility with The Simpsons - Bart vs. The Space Mutants.
 - Added compatibility with Thunder Blade.
 - Added compatibility with Time Soldiers.
 - Added compatibility with Ultima IV - Quest of the Avatar.
