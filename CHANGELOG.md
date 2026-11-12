@@ -39,6 +39,7 @@
 - Added compatibility with Dragon Crystal.
 - Added compatibility with F1.
 - Added compatibility with G-LOC - Air Battle.
+- Added compatibility with Galaxy Force.
 - Added compatibility with Global Defense.
 - Added compatibility with Global Gladiators.
 - Added compatibility with Heroes of the Lance.
