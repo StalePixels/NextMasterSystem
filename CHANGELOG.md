@@ -51,6 +51,7 @@
 - Added compatibility with Great Volleyball.
 - Added compatibility with Heroes of the Lance.
 - Added compatibility with Home Alone.
+- Added compatibility with James Bond 007 - The Duel.
 - Added compatibility with James Pond 2 - Codename RoboCod.
 - Added compatibility with Joe Montana Football.
 - Added compatibility with Jurassic Park.
