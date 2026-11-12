@@ -144,6 +144,7 @@
 - Added compatibility with World Class Leaderboard.
 - Added compatibility with WWF Wrestlemania - Steel Cage Challenge.
 - Added compatibility with Zillion II - The Tri Formation.
+- Added compatibility with Zool - Ninja of the 'Nth' Dimension.
 
 - Improved compatibility with Alien Syndrome.
 - Improved compatibility with Bubble Bobble.
