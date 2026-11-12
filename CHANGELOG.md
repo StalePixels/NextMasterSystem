@@ -48,6 +48,7 @@
 - Added compatibility with Great Volleyball.
 - Added compatibility with Heroes of the Lance.
 - Added compatibility with Joe Montana Football.
+- Added compatibility with Line of Fire.
 - Added compatibility with Michael Jackson's Moonwalker.
 - Added compatibility with Quartet.
 - Added compatibility with Rocky.
