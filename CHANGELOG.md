@@ -48,6 +48,7 @@
 - Added compatibility with SpellCaster.
 - Added compatibility with Super Tetris.
 - Added compatibility with Taito Chase H.Q..
+- Added compatibility with Tecmo World Cup '93.
 - Added compatibility with The Cyber Shinobi.
 - Added compatibility with Deep Duck Trouble Starring Donald Duck.
 - Added compatibility with Desert Strike.
