@@ -105,6 +105,7 @@
 - Added compatibility with Ms. Pac-Man.
 - Added compatibility with Ninja Gaiden.
 - Added compatibility with Olympic Gold.
+- Added compatibility with The NewZealand Story.
 - Added compatibility with The Ninja.
 - Added compatibility with The Ottifants.
 - Added compatibility with OutRun Europa.
