@@ -13,6 +13,7 @@
 - Added compatibility with Alien Storm.
 - Added compatibility with Altered Beast.
 - Added compatibility with Andre Agassi Tennis.
+- Added compatibility with Assault City.
 - Added compatibility with Asterix.
 - Added compatibility with Asterix and the Great Rescue.
 - Added compatibility with Asterix and the Secret Mission.
