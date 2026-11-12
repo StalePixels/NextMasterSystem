@@ -37,6 +37,7 @@
 - Added compatibility with Cosmic Spacehead.
 - Added compatibility with Cyborg Hunter.
 - Added compatibility with Danan - The Jungle Fighter.
+- Added compatibility with Dead Angle.
 - Added compatibility with Dragon Crystal.
 - Added compatibility with Dynamite Duke.
 - Added compatibility with F1.
