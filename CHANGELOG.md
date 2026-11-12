@@ -44,6 +44,7 @@
 - Added compatibility with Galaxy Force.
 - Added compatibility with Global Defense.
 - Added compatibility with Global Gladiators.
+- Added compatibility with Great Volleyball.
 - Added compatibility with Heroes of the Lance.
 - Added compatibility with Joe Montana Football.
 - Added compatibility with Michael Jackson's Moonwalker.
