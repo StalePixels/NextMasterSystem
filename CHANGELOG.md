@@ -50,6 +50,7 @@
 - Added compatibility with Michael Jackson's Moonwalker.
 - Added compatibility with Quartet.
 - Added compatibility with Rocky.
+- Added compatibility with Running Battle.
 - Added compatibility with Shadow of the Beast.
 - Added compatibility with SpellCaster.
 - Added compatibility with Super Racing.
