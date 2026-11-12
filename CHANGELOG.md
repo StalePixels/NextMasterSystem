@@ -149,6 +149,7 @@
 - Added compatibility with Taz in Escape from Mars.
 - Added compatibility with Taz-Mania.
 - Added compatibility with The Simpsons - Bart vs. The Space Mutants.
+- Added compatibility with The Smurfs.
 - Added compatibility with Thunder Blade.
 - Added compatibility with Time Soldiers.
 - Added compatibility with Tom and Jerry - The Movie.
