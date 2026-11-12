@@ -25,6 +25,7 @@
 - Added compatibility with Battlemaniacs.
 - Added compatibility with Bomber Raid.
 - Added compatibility with Bonanza Bros.
+- Added compatibility with Bram Stoker's Dracula.
 - Added compatibility with Buggy Run.
 - Added compatibility with California Games.
 - Added compatibility with California Games II.
