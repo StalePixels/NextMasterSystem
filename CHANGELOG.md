@@ -51,6 +51,7 @@
 - Added compatibility with Home Alone.
 - Added compatibility with James Pond 2 - Codename RoboCod.
 - Added compatibility with Joe Montana Football.
+- Added compatibility with Jurassic Park.
 - Added compatibility with Line of Fire.
 - Added compatibility with Michael Jackson's Moonwalker.
 - Added compatibility with Quartet.
