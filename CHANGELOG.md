@@ -144,6 +144,7 @@
 - Added compatibility with Where in the World is Carmen Sandiego.
 - Added compatibility with Wimbledon.
 - Added compatibility with Wimbledon II.
+- Added compatibility with Wolfchild.
 - Added compatibility with Wonder Boy in Monster World.
 - Added compatibility with World Class Leaderboard.
 - Added compatibility with WWF Wrestlemania - Steel Cage Challenge.
