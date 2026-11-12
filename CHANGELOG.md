@@ -19,6 +19,7 @@
 - Added compatibility with Asterix and the Secret Mission.
 - Added compatibility with Ayrton Senna's Super Monaco GP II.
 - Added compatibility with Aztec Adventure.
+- Added compatibility with Back to the Future Part III.
 - Added compatibility with Baku Baku.
 - Added compatibility with Bank Panic.
 - Added compatibility with Basketball Nightmare.
