@@ -1,34 +1,74 @@
 # Changelog
 
-## Release 2, November 2026
+## Release 3, December 2026
 
 - Added compatibility with Ace of Aces.
+- Added compatibility with Aladdin.
+- Added compatibility with Altered Beast.
+- Added compatibility with Andre Agassi Tennis.
+- Added compatibility with Assault City.
+- Added compatibility with Back to the Future Part III.
+- Added compatibility with Basketball Nightmare.
+- Added compatibility with Batman Returns.
+- Added compatibility with Bram Stoker's Dracula.
+- Added compatibility with Cyborg Hunter.
+- Added compatibility with Dead Angle.
+- Added compatibility with Dynamite Duke.
+- Added compatibility with Fire & Forget II.
+- Added compatibility with Galaxy Force.
+- Added compatibility with Global Defense.
+- Added compatibility with Great Volleyball.
+- Added compatibility with Heroes of the Lance.
+- Added compatibility with Home Alone.
+- Added compatibility with James Bond 007 - The Duel.
+- Added compatibility with James Pond 2 - Codename RoboCod.
+- Added compatibility with Jurassic Park.
+- Added compatibility with Line of Fire.
+- Added compatibility with Michael Jackson's Moonwalker.
+- Added compatibility with Quartet.
+- Added compatibility with RoboCop 3.
+- Added compatibility with RoboCop Versus The Terminator.
+- Added compatibility with Rocky.
+- Added compatibility with Running Battle.
+- Added compatibility with SpellCaster.
+- Added compatibility with Super Racing.
+- Added compatibility with Super Tetris.
+- Added compatibility with Superman - The Man of Steel.
+- Added compatibility with Taito Chase H.Q.
+- Added compatibility with Tecmo World Cup '93.
+- Added compatibility with The Incredible Crash Dummies.
+- Added compatibility with The Incredible Hulk.
+- Added compatibility with The Jungle Book.
+- Added compatibility with The NewZealand Story.
+- Added compatibility with The Ninja.
+- Added compatibility with The Simpsons - Bart vs. The Space Mutants.
+- Added compatibility with The Smurfs.
+- Added compatibility with Time Soldiers.
+- Added compatibility with Tom and Jerry - The Movie.
+- Added compatibility with Wolfchild.
+- Added compatibility with World Class Leaderboard.
+- Added compatibility with Zool - Ninja of the 'Nth' Dimension.
+
+## Release 2, November 2026
+
 - Added compatibility with Action Fighter.
 - Added compatibility with After Burner.
-- Added compatibility with Aladdin.
 - Added compatibility with Aleste.
 - Added compatibility with Alex Kidd - High-Tech World.
 - Added compatibility with Alex Kidd - The Lost Stars.
 - Added compatibility with Alex Kidd in Shinobi World.
 - Added compatibility with Alien Storm.
-- Added compatibility with Altered Beast.
-- Added compatibility with Andre Agassi Tennis.
-- Added compatibility with Assault City.
 - Added compatibility with Asterix.
 - Added compatibility with Asterix and the Great Rescue.
 - Added compatibility with Asterix and the Secret Mission.
 - Added compatibility with Ayrton Senna's Super Monaco GP II.
 - Added compatibility with Aztec Adventure.
-- Added compatibility with Back to the Future Part III.
 - Added compatibility with Baku Baku.
 - Added compatibility with Bank Panic.
-- Added compatibility with Basketball Nightmare.
-- Added compatibility with Batman Returns.
 - Added compatibility with Battle Out Run.
 - Added compatibility with Battlemaniacs.
 - Added compatibility with Bomber Raid.
 - Added compatibility with Bonanza Bros.
-- Added compatibility with Bram Stoker's Dracula.
 - Added compatibility with Buggy Run.
 - Added compatibility with California Games.
 - Added compatibility with California Games II.
@@ -40,38 +80,13 @@
 - Added compatibility with Columns.
 - Added compatibility with Cool Spot.
 - Added compatibility with Cosmic Spacehead.
-- Added compatibility with Cyborg Hunter.
 - Added compatibility with Danan - The Jungle Fighter.
-- Added compatibility with Dead Angle.
 - Added compatibility with Dragon Crystal.
-- Added compatibility with Dynamite Duke.
 - Added compatibility with F1.
-- Added compatibility with Fire & Forget II.
 - Added compatibility with G-LOC - Air Battle.
-- Added compatibility with Galaxy Force.
-- Added compatibility with Global Defense.
 - Added compatibility with Global Gladiators.
-- Added compatibility with Great Volleyball.
-- Added compatibility with Heroes of the Lance.
-- Added compatibility with Home Alone.
-- Added compatibility with James Bond 007 - The Duel.
-- Added compatibility with James Pond 2 - Codename RoboCod.
 - Added compatibility with Joe Montana Football.
-- Added compatibility with Jurassic Park.
-- Added compatibility with Line of Fire.
-- Added compatibility with Michael Jackson's Moonwalker.
-- Added compatibility with Quartet.
-- Added compatibility with RoboCop 3.
-- Added compatibility with RoboCop Versus The Terminator.
-- Added compatibility with Rocky.
-- Added compatibility with Running Battle.
 - Added compatibility with Shadow of the Beast.
-- Added compatibility with SpellCaster.
-- Added compatibility with Super Racing.
-- Added compatibility with Super Tetris.
-- Added compatibility with Superman - The Man of Steel.
-- Added compatibility with Taito Chase H.Q..
-- Added compatibility with Tecmo World Cup '93.
 - Added compatibility with The Cyber Shinobi.
 - Added compatibility with Deep Duck Trouble Starring Donald Duck.
 - Added compatibility with Desert Strike.
@@ -101,9 +116,6 @@
 - Added compatibility with Land of Illusion Starring Mickey Mouse.
 - Added compatibility with Legend of Illusion Starring Mickey Mouse.
 - Added compatibility with Lemmings.
-- Added compatibility with The Incredible Crash Dummies.
-- Added compatibility with The Incredible Hulk.
-- Added compatibility with The Jungle Book.
 - Added compatibility with The Lion King.
 - Added compatibility with Lord of the Sword.
 - Added compatibility with The Lucky Dime Caper Starring Donald Duck.
@@ -118,8 +130,6 @@
 - Added compatibility with Ms. Pac-Man.
 - Added compatibility with Ninja Gaiden.
 - Added compatibility with Olympic Gold.
-- Added compatibility with The NewZealand Story.
-- Added compatibility with The Ninja.
 - Added compatibility with The Ottifants.
 - Added compatibility with OutRun Europa.
 - Added compatibility with Pac-Mania.
@@ -163,22 +173,15 @@
 - Added compatibility with Super Space Invaders.
 - Added compatibility with Taz in Escape from Mars.
 - Added compatibility with Taz-Mania.
-- Added compatibility with The Simpsons - Bart vs. The Space Mutants.
-- Added compatibility with The Smurfs.
 - Added compatibility with Thunder Blade.
-- Added compatibility with Time Soldiers.
-- Added compatibility with Tom and Jerry - The Movie.
 - Added compatibility with Ultima IV - Quest of the Avatar.
 - Added compatibility with Vigilante.
 - Added compatibility with Where in the World is Carmen Sandiego.
 - Added compatibility with Wimbledon.
 - Added compatibility with Wimbledon II.
-- Added compatibility with Wolfchild.
 - Added compatibility with Wonder Boy in Monster World.
-- Added compatibility with World Class Leaderboard.
 - Added compatibility with WWF Wrestlemania - Steel Cage Challenge.
 - Added compatibility with Zillion II - The Tri Formation.
-- Added compatibility with Zool - Ninja of the 'Nth' Dimension.
 
 - Improved compatibility with Alien Syndrome.
 - Improved compatibility with Bubble Bobble.
